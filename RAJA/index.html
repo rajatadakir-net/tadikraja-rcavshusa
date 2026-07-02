@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ticket Match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ticket-container">
+
+    <div class="top-info">
+      <p class="date">mercredi  2 Juillet. 2026</p>
+      <p class="stadium">Complexe Sportif Mohammed V</p>
+    </div>
+
+    <div class="teams">
+      <div class="team">
+        <img src="raja.png" class="logo" alt="RAJA">
+        <p class="team-name">RAJA</p>
+      </div>
+
+      <div class="middle">
+        <p class="days-left" id="daysLeft">jours</p>
+        <h1 class="time">18:00</h1>
+      </div>
+
+      <div class="team">
+        <img src="husa.png" class="logo" alt="FUS">
+        <p class="team-name">HUSA</p>
+      </div>
+    </div>
+
+   <div class="qr-box">
+  <canvas id="qrCanvas" width="180" height="180"></canvas>
+</div>
+
+<<div class="qr-timer">
+    <div class="timer-bar" id="timerBar"></div>
+</div>
+
+<p class="timer-text">
+    Ce QR code se met à jour toutes les <span id="timerValue">02:00</span>
+</p>
+
+<p class="security-text">
+      Pour votre sécurité,<br>
+      votre QR Code s'affichera quelques<br>
+      heures avant le match.
+    </p>
+
+    <div class="info-card">
+      <div class="info-col">
+        <p class="label">Catégorie</p>
+        <p class="value">Tribune Est - Sud</p>
+
+        <p class="label mt">Rang</p>
+        <p class="value">AH</p>
+      </div>
+
+      <div class="info-col center">
+        <p class="label">Porte</p>
+        <p class="value big">23</p>
+
+        <p class="label mt">Siège</p>
+        <p class="value big">55</p>
+      </div>
+
+      <div class="info-col right">
+        <p class="label">Zone</p>
+        <p class="value big">Zone 7</p>
+      </div>
+
+      <div class="bottom-row">
+        <p class="clock" id="liveClock">--:--:--</p>
+        <span class="code">PEZC</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
